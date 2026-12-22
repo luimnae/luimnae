@@ -1,7 +1,5 @@
 <img src="assets/banner.svg" width="100%" alt="Luimnae. For the love of the game. The mountain range is my last twelve months of GitHub contributions.">
 
-I design and build websites and business software in Paris, from the first sketch to the live server.
-
 The mountains above are my last twelve months on GitHub, redrawn every day. Most of that work is in private repositories, so here is what you can see of it.
 
 <img src="assets/contributions.svg" alt="Contributions this past year"> <img src="assets/active-days.svg" alt="Active days this past year"> <img src="assets/streak.svg" alt="Best run of days in a row">
