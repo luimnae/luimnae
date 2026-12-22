@@ -8,9 +8,9 @@ The more you fuck around the more you find out !
 
 ### Live work
 
-- **[luimnae.com](https://luimnae.com)**: my studio, for brands, websites and AI operations.
-- **[gallusmenuiseries.fr](https://gallusmenuiseries.fr)**: a 3D website for a French joinery company, with its own content admin.
-- **[naibel.fr](https://naibel.fr)**: a French and English site for a wedding photographer in Paris.
+- **[luimnae.com](https://luimnae.com)**: started as a test on AI capabilities regarding Artistic Direction, ended up just being there. 
+- **[gallusmenuiseries.fr](https://gallusmenuiseries.fr)**: a 3D website for a French joinery company
+- **[naibel.fr](https://naibel.fr)**: a French and English Photographer Website (HIRE HER)
 - **Private tools for companies**
 
 ### What I build with
